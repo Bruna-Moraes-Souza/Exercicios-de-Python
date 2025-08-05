@@ -1,0 +1,17 @@
+fruta= str("morango")
+idade= int("2")
+peso= float("35.0")
+vermelho=bool (True)
+amarelo=bool (False) 
+
+# Separar variaveis na tela 
+print("fruta" , end=":")
+print(fruta)
+print("idade" , end=":")
+print(idade)
+print("peso" , end=":")
+print(peso)
+print("vermelho" , end=":")
+print(vermelho)
+print("amarelo" , end=":")
+print(amarelo)
